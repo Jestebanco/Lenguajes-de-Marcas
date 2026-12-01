@@ -1,0 +1,49 @@
+h1 {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  font-size: 30px;
+  color: darkslateblue;
+  font-weight: bold;
+}
+table {
+  border-collapse: collapse;
+  border: 2px solid black;
+  width: 80%;
+}
+th {
+  background-color: aqua;
+}
+td,
+th {
+  border: 1px solid black;
+  padding: 5px;
+  text-align: center;
+}
+td {
+  font-size: 14px;
+}
+body {
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+}
+.LENGUAJES {
+  background-color: rgb(241, 116, 164);
+}
+.SISTEMAS {
+  background-color: rgb(28, 179, 249);
+}
+.PROGRAMACION {
+  background-color: rgb(22, 152, 13);
+}
+.BASE {
+  background-color: blueviolet;
+}
+.ENTORNOS {
+  background-color: darkslategray;
+}
+.DIGITALIZACION {
+  background-color: salmon;
+}
+.LIBERTAD {
+  background-color: gold;
+}
